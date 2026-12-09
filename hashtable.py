@@ -1,7 +1,3 @@
-# insert(), get(), key updates, and dynamic table doubling at
-# a load factor threshold of 0.75.
-# table_locate
-
 _EMPTY = object()  # sentinel for empty slots
 
 class HashTable:

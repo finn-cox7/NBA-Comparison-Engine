@@ -1,6 +1,5 @@
 import random
 import unittest
-
 import pandas as pd
 
 from engine import FEATURES, euclidean, scale_features, top_k_heap, top_k_sorted

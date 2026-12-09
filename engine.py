@@ -25,7 +25,6 @@ FEATURES = ["pts", "reb", "ast", "stl", "blk",
             "rim", "paint", "mid", "corner3", "atb3"]
 MIN_SEASON = 2000
 
-
 # ---------------------------------------------------------------- loading
 
 def load_players(path="data/players_clean.csv"):
